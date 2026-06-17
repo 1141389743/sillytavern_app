@@ -1,0 +1,30 @@
+name: sillytavern_app
+description: SillyTavern 移动客户端 - 连接你的酒馆AI服务端，随时随地和角色聊天。
+publish_to: 'none'
+version: 1.1.0+3
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  http: ^1.1.0
+  provider: ^6.1.1
+  shared_preferences: ^2.2.2
+  cached_network_image: ^3.3.1
+  flutter_markdown: ^0.6.18
+  intl: ^0.18.1
+  path_provider: ^2.1.1
+  file_picker: ^8.0.0
+  image_picker: ^1.0.7
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
+  assets: []
